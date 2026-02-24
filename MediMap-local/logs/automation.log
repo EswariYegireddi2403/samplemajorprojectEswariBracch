@@ -1,0 +1,242 @@
+2026-02-24 08:44:19 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 08:44:20 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 08:44:28 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 08:44:48 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 08:44:48 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 08:44:48 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 08:44:49 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 08:44:50 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 08:44:51 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 08:44:51 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 08:44:51 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 08:44:51 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 08:44:57 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 08:44:57 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 08:44:58 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 08:44:58 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 08:44:59 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 08:44:59 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 08:45:00 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 08:45:00 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 08:45:01 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 08:45:01 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 09:56:04 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 09:56:06 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 09:56:15 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 09:56:41 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 09:56:42 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 09:56:42 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 09:56:42 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 09:56:44 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 09:56:45 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 09:56:45 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 09:56:45 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 09:56:45 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 09:56:52 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 09:56:52 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 09:56:54 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 09:56:54 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 09:56:56 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 09:56:56 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 09:56:59 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 09:56:59 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 09:56:59 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 09:56:59 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 10:01:08 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 10:01:10 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 10:01:23 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 10:01:49 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 10:01:50 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 10:01:50 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 10:01:50 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 10:01:52 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 10:01:53 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 10:01:53 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 10:01:53 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 10:01:53 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 10:02:02 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 10:02:02 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 10:02:03 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 10:02:03 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 10:02:05 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 10:02:05 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 10:02:07 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 10:02:07 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 10:02:07 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 10:02:07 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 14:51:41 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 14:51:43 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 14:51:54 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 14:52:33 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 14:52:34 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 14:52:34 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 14:52:34 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 14:52:37 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 14:52:38 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 14:52:38 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 14:52:38 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 14:52:38 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 14:52:48 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 14:52:48 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 14:52:49 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:52:49 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:52:51 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:52:51 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:52:54 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:52:54 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:52:55 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 14:52:55 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 14:55:08 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 14:55:09 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 14:55:18 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 14:55:54 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 14:55:54 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 14:55:54 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 14:55:55 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 14:55:56 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 14:55:58 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 14:55:58 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 14:55:58 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 14:55:58 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 14:56:06 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 14:56:06 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 14:56:08 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:56:08 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:56:11 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:56:11 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:56:15 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 14:56:15 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 14:56:15 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 14:56:15 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 14:59:13 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 14:59:14 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 14:59:24 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:00:03 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:00:03 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:00:04 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:00:04 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:00:07 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:00:08 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:00:08 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:00:08 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:00:08 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:00:18 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:00:18 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:00:20 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:00:20 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:00:23 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:00:23 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:00:26 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:00:27 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:00:27 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:00:27 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 15:06:51 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 15:06:53 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 15:07:01 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:07:47 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:07:48 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:07:48 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:07:48 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:07:49 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:07:51 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:07:51 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:07:52 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:07:52 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:08:00 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:08:00 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:08:02 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:08:02 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:08:05 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:08:06 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:08:09 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:08:09 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:08:09 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:08:09 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 15:21:40 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 15:21:42 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 15:21:51 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:22:33 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:22:34 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:22:34 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:22:34 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:22:37 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:22:37 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:22:37 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:22:37 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:22:37 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:22:48 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:22:49 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:22:50 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:22:50 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:22:53 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:22:53 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:22:56 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:22:56 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:22:57 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:22:57 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 15:27:44 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 15:27:45 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 15:27:56 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:29:04 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:29:04 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:29:04 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:29:04 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:29:06 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:29:06 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:29:06 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:29:06 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:29:06 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:29:12 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:29:12 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:29:13 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:29:13 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:29:14 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:29:14 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:29:15 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:29:15 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:29:15 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:29:15 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 15:38:20 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 15:38:21 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 15:38:30 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:38:51 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:38:52 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:38:52 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:38:52 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:38:54 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:38:54 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:38:54 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:38:54 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:38:54 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:39:02 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:39:02 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:39:03 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:39:03 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:39:04 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:39:04 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:39:05 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:39:05 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:39:05 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:39:05 INFO  PractoTest:188 - testCorporateForm completed successfully.
+2026-02-24 15:40:51 INFO  PractoTest:46 - Starting testHospitalSearch...
+2026-02-24 15:40:52 INFO  PractoTest:52 - Searched location: Bangalore
+2026-02-24 15:40:59 INFO  PractoTest:55 - Searched service: Hospital
+2026-02-24 15:41:20 INFO  PractoTest:60 - Hospitals with Parking (>3.5 Rating): [Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Manipal Hospitals, Koshys Hospital, Motherhood Hospital, Motherhood Hospital, Apollo Cradle & Children’s Hospital, Cloudnine Hospital - Old Airport Road, Cloudnine Hospital, Manipal Hospital, Millers Road ( Vikram Hospitals ), Motherhood Hospital, Cloudnine Hospital - Whitefield]
+2026-02-24 15:41:20 INFO  PractoTest:75 - testHospitalSearch completed successfully.
+2026-02-24 15:41:20 INFO  PractoTest:85 - Starting testTopCities...
+2026-02-24 15:41:20 INFO  PractoTest:90 - Navigated back to home page.
+2026-02-24 15:41:22 INFO  PractoTest:94 - Clicked on Lab Tests link.
+2026-02-24 15:41:22 INFO  PractoTest:101 - Top Diagnostic Cities: [Bangalore, Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad]
+2026-02-24 15:41:22 INFO  PractoTest:114 - testTopCities completed successfully.
+2026-02-24 15:41:22 INFO  PractoTest:124 - Starting testCorporateForm...
+2026-02-24 15:41:22 INFO  PractoTest:128 - Main window handle saved.
+2026-02-24 15:41:28 INFO  PractoTest:131 - Navigated to Corporate Wellness page.
+2026-02-24 15:41:28 INFO  PractoTest:138 - Switched to window with title: Employee Health | Corporate Health & Wellness Plans | Practo
+2026-02-24 15:41:29 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:41:29 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:41:30 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:41:30 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:41:31 INFO  PractoTest:167 - Filled Corporate Wellness form with sample data.
+2026-02-24 15:41:31 INFO  PractoTest:173 - Submit Button Enabled: false
+2026-02-24 15:41:31 INFO  PractoTest:187 - Switched back to main window.
+2026-02-24 15:41:31 INFO  PractoTest:188 - testCorporateForm completed successfully.
